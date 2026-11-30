@@ -30,3 +30,5 @@ permalink: /about/
 ---
 
 ## 研究室の風景
+
+![](/static/labo/labo3.jpeg)

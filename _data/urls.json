@@ -12,12 +12,12 @@
   },
   {
     "text": "メンバー",
-    "url": "/member",
+    "url": "/member/",
     "icon": "fa-users"
   },
   {
     "text": "研究",
-    "url": "/Achievements",
+    "url": "/projects/",
     "icon": "fa-graduation-cap"
   },
   {

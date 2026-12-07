@@ -8,17 +8,17 @@ layout: default
 
     <div class="projects row">
     {% include project_tags.html %}
-    {% for i in site.data.achievements %}
+    {% for i in site.data.projects %}
     <div class="project-item col-md-4 col-sm-6 col-xs-12" data-tags='{{ i.tags | jsonify | downcase }}'>
-    	<div class="well achievements-outer">
-    		<div class="achievements-inner">
-    			<a href="/static/achievements/{{ i.image }}" class="thickbox">
-    			<div class="achievements-img bordered" style="background-image: url('/static/achievements/{{ i.image }}');"></div>
+    	<div class="well project-outer">
+    		<div class="project-inner">
+    			<a href="/static/projects/{{ i.image }}" class="thickbox">
+    			<div class="projects-img bordered" style="background-image: url('/static/projects/{{ i.image }}');"></div>
                 </a>
                 {% if i.url %} <a href="{{ i.url }}"> {% endif %}
     			<h3 class="project-headlines">{{ i.name }}</h3>
     			{% if i.url %} </a> {% endif %}
-    			<div class="achievements-content">
+    			<div class="projects-content">
     				<div class="tag-holder">
     				{% if i.tags %} 
     					{% for j in i.tags %}
@@ -28,11 +28,11 @@ layout: default
     				</div>
     				
     			</div>
-    			<div class="achievements-footer"> 
+    			<div class="projects-footer"> 
     				{% if i.url %} 
-    				<a href="{{ i.url }}" class="btn btn-info btn-raised btn-sm achievements-link">View</a>
+    				<a href="{{ i.url }}" class="btn btn-info btn-raised btn-sm projects-link">View</a>
     				{% endif %}
-    				<span class="achievements-timeline">{{ i.date }}</span>
+    				<span class="projects-timeline">{{ i.date }}</span>
     			</div>
     		</div>
     	</div>

@@ -186,8 +186,13 @@ footer {
     margin-bottom: 30px;
 }
 
+/* prev / next リンク行の余白。
+   .well の下 padding(19px) に対して上に余白を確保し、枠の下側に寄せる。
+   margin-top にすると直前の <p> の margin-bottom(bootstrap で 20px) と
+   相殺されるので、padding-top を使っている。 */
 .page-navi {
-    margin-bottom: 30px;
+    padding-top: 24px;
+    margin-bottom: 0;
 }
 
 /* prev / next が float（.pull-left / .pull-right）のため .page-navi の

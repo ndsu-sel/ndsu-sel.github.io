@@ -17,6 +17,6 @@ SBOM（Software Bill of Materials: ソフトウェア部品表）は、ソフト
 ソフトウェアサプライチェーンセキュリティを支えるSBOMの生成・統合・活用に取り組んでいます。
 
 - Q&Aサイトを通したSBOM利用者視点での課題分析 *(W. Otoda et al., "SBOM Challenges for Developers: From Analysis of Stack Overflow Questions," SERA 2024)*{:.text-small}
-- 脆弱性診断とファイル検証を行うツールOsmy *(R. Kishimotoet al., "Osmy: A Tool for Periodic Software Vulnerability Assessment and File Integrity Verification using SPDX Documents," SANER 2024)*{:.text-small}
+- 脆弱性診断とファイル検証を行うツールOsmy *(R. Kishimoto et al., "Osmy: A Tool for Periodic Software Vulnerability Assessment and File Integrity Verification using SPDX Documents," SANER 2024)*{:.text-small}
 - SBOM消費ツールのための評価用データセット *(R. Kishimoto et al., "A Dataset of Software Bill of Materials for Evaluating SBOM Consumption Tools," MSR 2025)*{:.text-small}
 - 複数のSBOM生成ツールの出力を統合するsbom-unifier *(Y. Moriwaki et al., "sbom-unifier: Integration Framework for Heterogeneous SBOMs," ICSME 2026)*{:.text-small}

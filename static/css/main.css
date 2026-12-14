@@ -177,3 +177,23 @@ footer {
 .text-small {
   font-size: 0.8em;
 }
+
+/* ------------------------------------------------------------------
+ * Posts (移植元: _sass/_layout.scss)
+ * h2〜h4 のサイズ指定は bootstrap 側と重複するため意図的に持ち込まない。
+ * ------------------------------------------------------------------ */
+.post-content {
+    margin-bottom: 30px;
+}
+
+.page-navi {
+    margin-bottom: 30px;
+}
+
+/* prev / next が float（.pull-left / .pull-right）のため .page-navi の
+   高さが 0 になり、.well の白枠がリンクまで伸びなかった。 */
+.page-navi::after {
+    content: "";
+    display: table;
+    clear: both;
+}

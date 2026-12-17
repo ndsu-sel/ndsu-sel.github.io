@@ -6,7 +6,6 @@
 			if( $(this).hasClass('all')){
 				selectedTags = [];
 				$('span.tag-filter').removeClass("label-primary");
-				$(this).addClass("label-primary");
 				$('.project-item').showAll();
 			}else{
 				if( $(this).hasClass("label-primary") ){

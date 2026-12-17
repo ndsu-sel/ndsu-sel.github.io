@@ -12,9 +12,7 @@ layout: default
     <div class="project-item col-md-4 col-sm-6 col-xs-12" data-tags='{{ i.tags | jsonify | downcase }}'>
     	<div class="well project-outer">
     		<div class="project-inner">
-    			<a href="/static/projects/{{ i.image }}" class="thickbox">
-    			<div class="projects-img bordered" style="background-image: url('/static/projects/{{ i.image }}');"></div>
-                </a>
+    			<div class="project-img bordered" style="background-image: url('/static/projects/header/{{ i.image }}');"></div>
                 {% if i.url %} <a href="{{ i.url }}"> {% endif %}
     			<h3 class="project-headlines">{{ i.name }}</h3>
     			{% if i.url %} </a> {% endif %}
@@ -28,11 +26,11 @@ layout: default
     				</div>
     				
     			</div>
-    			<div class="projects-footer"> 
+    			<div class="project-footer"> 
     				{% if i.url %} 
-    				<a href="{{ i.url }}" class="btn btn-info btn-raised btn-sm projects-link">View</a>
+    				<a href="{{ i.url }}" class="btn btn-info btn-raised btn-sm project-link">View</a>
     				{% endif %}
-    				<span class="projects-timeline">{{ i.date }}</span>
+    				<span class="project-timeline">{{ i.date }}</span>
     			</div>
     		</div>
     	</div>

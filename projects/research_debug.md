@@ -15,5 +15,12 @@ permalink: /projects/debug
 
 実行トレースを使って過去の状態をたどり、コードの変更が実行にどう影響したのかを把握しやすくする研究を行っています。
 
-- Log4jを対象にした、開発者のガイドの使い方の調査 *(T. Kanda et al., "didiffff: A Viewer for Comparing Changes in both Code and Execution Traces," ICPC 2022)*{:.text-small}
-- ガイドの構成要素（変更点の説明、コード例、手順など）の分析 *(神田ら, "JCompaths: 実行経路の比較と可視化を行うコードレビュー向けツール," コンピュータ ソフトウェア, 2025)*{:.text-small}
+- コードと実行トレースの変更を並べて比較するdidiffff *(T. Kanda et al., "didiffff: A Viewer for Comparing Changes in both Code and Execution Traces," ICPC 2022)*{:.text-small}
+- 実行経路の比較と可視化でコードレビューを支援するJCompaths *(神田ら, "JCompaths: 実行経路の比較と可視化を行うコードレビュー向けツール," コンピュータ ソフトウェア, 2025)*{:.text-small}
+
+### 参考画像
+
+JCompathsの実行例。
+赤の行を不等号を書き換えて緑の行に変更したところ、if文に入るループが変わり（83行目からの色付きの四角）、紫色の変数の内容が変化した（丸123）ことが可視化されている。
+
+![JCompaths](/static/projects/article/debug_jc-m82.png)

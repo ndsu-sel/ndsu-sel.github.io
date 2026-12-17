@@ -13,7 +13,7 @@
 	},
 	{
 		"name": "テーマ概要：デバッグ支援",
-		"image": "placeholder.jpg",
+		"image": "debug.png",
 		"url": "/projects/debug",
 		"tags": ["デバッグ"]
 	},

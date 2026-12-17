@@ -24,6 +24,20 @@
 .row-title {
     display: flex;
 }
+
+.list-group .list-group-item .row-title {
+    align-items: baseline;   /* 日付とタイトル1行目のベースラインを揃える */
+}
+.list-group .list-group-item .row-title .list-group-item-heading {
+    flex: 1 1 auto;
+    min-width: 0;            /* 長いタイトルでも flex 内で折り返せるように */
+}
+.list-group .list-group-item .row-title .least-content {
+    position: static;
+    flex: 0 0 auto;          /* 日付は縮小させない */
+    padding-left: 12px;
+    white-space: nowrap;
+}
 .row-picture {
     display: inline-block;
     vertical-align: top;

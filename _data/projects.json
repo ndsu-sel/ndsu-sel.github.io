@@ -1,13 +1,13 @@
 [
 	{
 		"name": "テーマ概要：ソフトウェア部品表（SBOM）",
-		"image": "placeholder.jpg",
+		"image": "sbom.png",
 		"url": "/projects/sbom",
 		"tags": ["サプライチェーン"]
 	},
 	{
 		"name": "テーマ概要：ライブラリ移行ガイド",
-		"image": "placeholder.jpg",
+		"image": "migration.png",
 		"url": "/projects/migration",
 		"tags": ["ドキュメント"]
 	},
@@ -19,13 +19,13 @@
 	},
 	{
 		"name": "テーマ概要：OSSライセンス",
-		"image": "placeholder.jpg",
+		"image": "license.png",
 		"url": "/projects/license",
 		"tags": ["サプライチェーン"]
 	},
 	{
 		"name": "テーマ概要：Q&Aサイト分析",
-		"image": "placeholder.jpg",
+		"image": "so.png",
 		"url": "/projects/so",
 		"tags": ["ドキュメント"]
 	}

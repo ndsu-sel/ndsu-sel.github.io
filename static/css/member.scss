@@ -43,7 +43,7 @@ $text_size: 13px;
 
 
     .member-img {
-        height: 200px;
+        aspect-ratio: 1 / 1;
         display: block;
         @include bg( cover );
     }

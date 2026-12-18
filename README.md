@@ -1,21 +1,14 @@
-## HCZ Material theme
+## ndsu-sel.github.io
 
-This is a simple personal material theme, best suited for personal authors, programmars, bloggers. 
+ノートルダム清心女子大学
+情報デザイン学部
+情報デザイン学科
+ソフトウェア工学研究室 Webサイト
 
-### Demo
-* [https://codeasashu.github.io/hcz-jekyll-blog](https://codeasashu.github.io/hcz-jekyll-blog/)
+### サイト
 
-#### Feature
+* [https://ndsu-sel.github.io/](https://ndsu-sel.github.io/)
 
-* Sitemap and XML Feed
-* Site Search 
-* Projects and tags
-* Paginations in homepage
-* Posts under category
-* Highlight pre
-* Next & Previous Post
-* Disqus comment
+### テーマ
 
-#### Screenshot
-
-![Screenshot Home Page](https://raw.githubusercontent.com/ashutosh2k12/jekyllthemes/master/thumbnails/hcz-material.png  "Screenshot Home Page")
+* [HCZ Material theme](https://github.com/codeasashu/hcz-jekyll-blog)
